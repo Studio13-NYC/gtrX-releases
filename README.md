@@ -9,7 +9,7 @@ Follow the TAB, watch the fretting hand and practice with a recording at your ow
 1. Download **gtrX-Browser.zip** above. If Finder already shows a **gtrX** folder, open it. Otherwise, double-click the ZIP to extract it.
 2. In the folder, Control-click **gtrX.html**, then choose **Open With → Google Chrome**. Use a recent version with graphics acceleration enabled.
 3. Press **Space** to play the short barré warmup. Drag the guitar to see the hand from another angle.
-4. Click **Open** in the player and choose a song from **Songs**. Both main scores include the recording. Turn **Synth** on to hear the guitar guide with it.
+4. Click **Library** and choose a song under **Included scores**. Both main scores include the recording. Turn **Synth** on to hear the guitar guide with it.
 
 The player runs locally after download. No gtrX installation, account, Apple certificate or server is required. Keep the extracted folder. GitHub’s automatically generated source archives contain just this page.
 
@@ -22,8 +22,8 @@ The player runs locally after download. No gtrX installation, account, Apple cer
 
 The TAB covers one guitar part. Other instruments and guitar parts may continue through written rests and fades. Slides and fingering suggestions approximate the performance.
 
-- **Save both songs** with **Library → Add score or audio**. Select both main Guitar Pro files together. Keep the originals because browser storage can be cleared.
-- **Practice without the recording** using the earlier scores in **Songs/TAB only**.
+- **Set as default** beside any included song opens it on your next visit. This preference needs browser storage. Use **Open** to load your own Guitar Pro files.
+- **Practice without the recording** by choosing a **TAB only** entry in the Library. Standalone copies of all the scores are also in **Songs**.
 - **Hear isolated guitar** by opening the synced One Headlight score, choosing **Sync media** and attaching the FLAC in **Backing Tracks**. Leave both offsets at zero and both tempos equal. Choose **Apply**. **Sync media → Reset** restores the full recording. Some sounds are faint in the estimated stem.
 
 ## Tester feedback
